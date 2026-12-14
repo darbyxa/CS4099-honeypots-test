@@ -1,5 +1,4 @@
-# userdb.txt format taken from:
-# O’Leary, R. (2038). Cowrie Honeypot Customisation & Analysis. Medium. https://medium.com/@ryanoleary26/cowrie-honeypot-customisation-analysis-cf93c4ae745b
+# userdb.txt format taken from O'Leary, R. (2023).
 
 # Disable common combos
 *:x:!123456
