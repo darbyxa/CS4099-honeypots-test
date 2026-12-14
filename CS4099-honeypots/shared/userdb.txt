@@ -24,7 +24,7 @@
 *:x:!www
 
 # Disable permutations of 'test'
-/test[0-9a-z-A-Z]*/i:x:!*
+/^test[0-9a-zA-Z]*/i:x:!*
 
 # Disable common passwords for 'oracle'
 oracle:x:!/Oracle[0-9a-zA-Z]*/i
@@ -36,10 +36,10 @@ oracle:x:!/Oracle[0-9a-zA-Z]*/i
 *:x:!/[a-zA-Z0-9]*ubuntu[a-zA-Z0-9]*/i
 *:x:!/[a-zA-Z0-9]*admin[a-zA-Z0-9]*/i
 *:x:!/[a-zA-Z0-9]*password[a-zA-Z0-9]*/i
-*:x:!/^[0-9]{1,8}/
+*:x:!/^[0-9]{1,8}$/
 
 # Disable passwords with length less than 3 characters (also disabled empty logins)
-*:x:!/^[a-zA-Z0-9]{0,2}$/i
+*:x:!/^.{0,2}$/
 
 knockknockwhosthere:x:!knockknockwhosthere
 
